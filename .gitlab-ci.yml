@@ -46,7 +46,7 @@ verify-tag-on-main:
 build-image:
   stage: build
   image:
-    name: gcr.io/kaniko-project/executor:debug
+    name: ghcr.io/osscontainertools/kaniko:debug
     entrypoint: [""]
   needs:
     - verify-tag-on-main
